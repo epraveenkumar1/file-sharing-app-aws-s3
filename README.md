@@ -44,7 +44,7 @@ major/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/epraveenkumar1/file-sharing-app-with-s3.git
+git clone https://github.com/praveenenjamoori/file-sharing-app-with-s3.git
 ```
 
 ### 2. Install dependencies
